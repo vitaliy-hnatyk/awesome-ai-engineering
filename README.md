@@ -322,6 +322,7 @@ A starter list — see [`docs/papers.md`](docs/papers.md) for a fuller reading l
 
 ## Newsletters & Blogs
 
+- [AI Weekly](https://aiweekly.co/) — Models, agents, research, and policy ranked from expert signals.
 - [Latent Space](https://www.latent.space/) — Swyx and Alessio on AI engineering.
 - [Import AI](https://importai.substack.com/) — Jack Clark's weekly roundup.
 - [The Batch](https://www.deeplearning.ai/the-batch/) — Andrew Ng's newsletter.
