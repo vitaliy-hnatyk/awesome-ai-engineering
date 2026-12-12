@@ -188,6 +188,7 @@ See [`docs/agents.md`](docs/agents.md) for design patterns.
 - [Langfuse](https://github.com/langfuse/langfuse) — Open-source LLM observability.
 - [Helicone](https://github.com/Helicone/helicone) — Open-source logging and analytics.
 - [Braintrust](https://www.braintrust.dev/) — Eval platform.
+- [NeoMundi](https://neomundi.io/) — Measures AI behavior and exports offline-verifiable evidence packs.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) — Open-source prompt testing.
 - [DeepEval](https://github.com/confident-ai/deepeval) — Unit testing framework for LLMs.
 - [Ragas](https://github.com/explodinggradients/ragas) — RAG-specific eval framework.
