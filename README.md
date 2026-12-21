@@ -281,6 +281,7 @@ See [`docs/safety.md`](docs/safety.md) for security practices.
 - [Windsurf](https://codeium.com/windsurf) — Agentic IDE.
 - [Continue](https://github.com/continuedev/continue) — Open-source IDE assistant.
 - [Aider](https://github.com/Aider-AI/aider) — AI pair programming in terminal.
+- [ReMynd](https://remyndai.com) — Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ### Libraries
 
